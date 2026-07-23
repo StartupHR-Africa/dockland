@@ -13,6 +13,7 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio",
+    "reset:password": "tsx scripts/reset-password.ts",
     "seed:admin": "tsx --env-file=.env.local scripts/seed-admin.ts",
     "seed:docs": "tsx --env-file=.env.local scripts/seed-documents.ts",
     "test": "vitest run",
