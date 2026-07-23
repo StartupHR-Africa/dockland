@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
-    "setup": "tsx --env-file=.env.local scripts/setup.ts",
-    "prebuild": "tsx --env-file=.env.local scripts/setup.ts",
+    "setup": "tsx scripts/setup.ts",
+    "prebuild": "tsx scripts/setup.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

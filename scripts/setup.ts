@@ -7,7 +7,13 @@
  * Can also be run manually: npm run setup
  */
 import { execSync } from 'child_process';
+import { existsSync } from 'fs';
 import { randomBytes } from 'crypto';
+import { config } from 'dotenv';
+
+// Load .env.local if present (local dev). In production, env vars are injected directly.
+if (existsSync('.env.local')) config({ path: '.env.local' });
+else if (existsSync('.env')) config({ path: '.env' });
 import { mkdir, writeFile } from 'fs/promises';
 import path from 'path';
 import { eq } from 'drizzle-orm';
