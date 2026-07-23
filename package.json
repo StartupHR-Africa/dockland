@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
+    "setup": "tsx --env-file=.env.local scripts/setup.ts",
+    "prebuild": "tsx --env-file=.env.local scripts/setup.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -16,13 +18,13 @@
     "test": "vitest run",
     "test:watch": "vitest"
   },
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "dependencies": {
-    "@esbuild/darwin-arm64": "^0.28.1",
     "@stripe/stripe-js": "^9.4.0",
-    "@tailwindcss/oxide-darwin-arm64": "^4.3.3",
     "better-auth": "^1.6.11",
     "drizzle-orm": "^0.45.2",
-    "lightningcss-darwin-arm64": "^1.33.0",
     "lucide-react": "^1.14.0",
     "next": "16.2.6",
     "postgres": "^3.4.9",
